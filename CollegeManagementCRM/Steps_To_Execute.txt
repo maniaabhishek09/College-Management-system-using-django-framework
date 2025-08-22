@@ -1,0 +1,21 @@
+1. Have Python Installed on your system and ensure that the path is set in environment variables.
+
+2. Open Command prompt in this directory and run these commands:
+
+	* pip install virtualenv
+	* virtualenv todo_env
+	* cd todo_env
+	* cd Scripts
+	* activate
+	* cd ../../
+	* cd CollegeManagement
+	* pip install -r requirements.txt
+	* python manage.py makemigrations
+	* python manage.py migrate
+	* python manage.py createsuperuser
+	* python manage.py runserver
+	
+3. Open http://127.0.0.1:8000/ on your browser. (If any problem occurs then try clearing your cache)
+
+4. To stop your server, in the Command Prompt press ctrl+c.
+	

@@ -1,0 +1,16 @@
+1. Install git on your system and configure it.
+
+2. Install heroku cli on your system and ensure that the path is setup.
+
+3. Create an Account on heroku
+
+4. Goto you project directory in command prompt
+
+5. Run these steps:
+	* git init
+	* git add -A
+	* git commit -m "Your Commit message"
+	* heroku login
+	* heroku create "sitename" (Instead of "sitename" mentione the name of what you want the website to be named as) Ex: heroku create college-crm-proj
+	* heroku git:remote -a "sitename" Ex: heroku git:remote -a college-crm-proj
+	* git push heroku master On success you can open the web application using www.college-crm-proj.herokuapp.com in your browser.
